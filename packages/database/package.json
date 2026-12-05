@@ -22,7 +22,7 @@
     "pg": "catalog:"
   },
   "devDependencies": {
-    "@types/pg": "^8.15.5",
+    "@types/pg": "^8.23.1",
     "pg-mem": "^3.0.5"
   }
 }
