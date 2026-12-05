@@ -1,4 +1,4 @@
-FROM node:24.18.1-bookworm-slim AS build
+FROM node:26.14.0-bookworm-slim AS build
 
 WORKDIR /workspace
 RUN corepack enable && corepack prepare pnpm@11.21.0 --activate
@@ -25,7 +25,7 @@ RUN pnpm build \
   && pnpm --filter @nehemiah/discord deploy --prod --legacy /out/discord \
   && pnpm --filter @nehemiah/database deploy --prod --legacy /out/database
 
-FROM node:24.18.1-bookworm-slim AS runtime
+FROM node:26.14.0-bookworm-slim AS runtime
 ENV NODE_ENV=production
 WORKDIR /app
 USER node
